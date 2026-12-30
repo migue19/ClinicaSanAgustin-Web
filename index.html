@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2026-12-29">
+  <link rel="stylesheet" href="styles.css?v=2026-12-30">
 
   <link rel="icon" href="assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -76,9 +76,9 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge-new"><span>Nuevo</span> Atención ambulatoria</span>
-          <h1>Tratamiento de adicciones <em>sin internamiento</em> en Puebla</h1>
-          <p class="lead">Comenzamos una nueva etapa: te acompañamos con atención médica, psiquiátrica y psicológica mientras sigues con tu trabajo, tu familia y tu vida diaria.</p>
+          <p class="hero-nuevo">Nueva etapa: atención ambulatoria</p>
+          <h1><span class="linea">Tratamiento de adicciones</span> <em class="linea">sin internamiento</em> <span class="linea">en Puebla</span></h1>
+          <p class="lead">Te acompañamos con atención médica, psiquiátrica y psicológica mientras sigues con tu trabajo, tu familia y tu vida diaria.</p>
           <div class="hero-actions">
             <a class="btn btn-wa" href="https://wa.me/522202855303?text=Hola%2C%20quiero%20agendar%20una%20valoraci%C3%B3n" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></svg>
@@ -86,17 +86,12 @@
             </a>
             <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
           </div>
-          <ul class="checks">
-            <li>Sin dejar tu trabajo ni tu casa</li>
-            <li>Psiquiatría, psicología y manejo médico en un solo lugar</li>
-            <li>Atención confidencial y sin juicios</li>
-          </ul>
         </div>
-        <div class="hero-media">
-          <img src="assets/placa.jpeg" alt="Clínica San Agustín en Puebla">
-          <div class="float-card">
-            <strong>Valoración inicial</strong>
-            Te escuchamos y definimos contigo el plan que mejor se adapta a ti.
+        <div class="vitrina">
+          <div class="vitrina-escena">
+            <div class="foto foto--atras"><img src="assets/galeria/jardin-entrada.webp" width="1000" height="666" alt="Jardín y entrada de la clínica"></div>
+            <div class="foto foto--frente"><img src="assets/galeria/placa.webp" width="1000" height="666" fetchpriority="high" alt="Placa de Clínica San Agustín en la entrada"></div>
+            <div class="foto foto--detalle"><img src="assets/galeria/consultorio-fuente.webp" width="1000" height="666" alt="Escritorio con vista a la fuente"></div>
           </div>
         </div>
       </div>
@@ -105,17 +100,17 @@
     <!-- POR QUÉ AMBULATORIO -->
     <section class="why" aria-label="Ventajas del tratamiento ambulatorio">
       <div class="container">
-        <div class="why-grid">
-          <div class="why-item">
-            <strong>Sigues con tu vida</strong>
+        <div class="columnas">
+          <div class="columna">
+            <h3>Sigues con tu vida</h3>
             <p>Acudes a consulta y sesiones sin dejar tu trabajo, estudios ni familia.</p>
           </div>
-          <div class="why-item">
-            <strong>Atención integral</strong>
+          <div class="columna">
+            <h3>Atención integral</h3>
             <p>Médico, psiquiatra y psicólogo trabajan coordinados en tu plan.</p>
           </div>
-          <div class="why-item">
-            <strong>Seguimiento cercano</strong>
+          <div class="columna">
+            <h3>Seguimiento cercano</h3>
             <p>Sesiones periódicas, grupos y pruebas para medir tu avance.</p>
           </div>
         </div>
@@ -125,69 +120,76 @@
     <!-- SERVICIOS -->
     <section id="servicios">
       <div class="container">
-        <span class="eyebrow">Servicios</span>
-        <h2 class="section-title">Tratamiento ambulatorio de adicciones</h2>
-        <p class="section-sub">Combinamos tratamiento médico y acompañamiento psicológico. Tras tu valoración, armamos contigo el plan que necesitas.</p>
+        <div class="section-header">
+          <h2 class="section-title">Tratamiento ambulatorio de adicciones</h2>
+          <p class="section-sub">Combinamos tratamiento médico y acompañamiento psicológico. Tras tu valoración, armamos contigo el plan que necesitas.</p>
+        </div>
 
-        <div class="grid grid-3">
-          <article class="card service featured">
+        <div class="servicios">
+          <article class="service service--grande">
             <div class="icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg>
             </div>
             <h3>Naltrexona oral e implante</h3>
             <p>Medicamento que ayuda a reducir el deseo de consumir alcohol y bloquea los efectos de los opioides. Disponible por vía oral o como implante de liberación prolongada.</p>
-            <ul class="tags"><li>Vía oral</li><li>Implante</li><li>Prescripción médica</li></ul>
-            <a class="btn btn-sm btn-wa" href="https://wa.me/522202855303?text=Hola%2C%20quiero%20informes%20sobre%20la%20naltrexona%20(oral%20o%20implante)" target="_blank" rel="noopener">Pedir informes</a>
+            <ul class="incluye"><li>Vía oral</li><li>Implante</li><li>Prescripción médica</li></ul>
+            <a class="btn btn-wa" href="https://wa.me/522202855303?text=Hola%2C%20quiero%20informes%20sobre%20la%20naltrexona%20(oral%20o%20implante)" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></svg>
+              Pedir informes
+            </a>
           </article>
 
-          <article class="card service">
+          <article class="service service--grande">
             <div class="icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M12 12v6M9 15h6"/></svg>
             </div>
             <h3>Desintoxicación en casa</h3>
             <p>Retiro de la sustancia supervisado por nuestro equipo médico en la comodidad de tu hogar, cuando la valoración clínica indica que es seguro hacerlo.</p>
-            <ul class="tags"><li>Supervisión médica</li><li>En tu hogar</li></ul>
-            <a class="btn btn-sm btn-wa" href="https://wa.me/522202855303?text=Hola%2C%20quiero%20informes%20sobre%20la%20desintoxicaci%C3%B3n%20en%20casa" target="_blank" rel="noopener">Pedir informes</a>
+            <ul class="incluye"><li>Supervisión médica</li><li>En tu hogar</li></ul>
+            <a class="btn btn-wa" href="https://wa.me/522202855303?text=Hola%2C%20quiero%20informes%20sobre%20la%20desintoxicaci%C3%B3n%20en%20casa" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></svg>
+              Pedir informes
+            </a>
           </article>
 
-          <article class="card service">
+          <article class="service">
             <div class="icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v5a4 4 0 0 0 8 0V3"/><path d="M10 12v3a5 5 0 0 0 10 0v-1"/><circle cx="20" cy="12" r="2"/></svg>
             </div>
             <h3>Consulta psiquiátrica</h3>
             <p>Diagnóstico y tratamiento médico de la adicción y de lo que suele acompañarla: ansiedad, depresión, insomnio y otros trastornos.</p>
-            <ul class="tags"><li>Diagnóstico</li><li>Manejo de medicamentos</li></ul>
-            <a class="btn btn-sm btn-wa" href="https://wa.me/522202855303?text=Hola%2C%20quiero%20agendar%20una%20consulta%20psiqui%C3%A1trica" target="_blank" rel="noopener">Pedir informes</a>
+            <ul class="incluye"><li>Diagnóstico</li><li>Manejo de medicamentos</li></ul>
+            <a class="mas" href="https://wa.me/522202855303?text=Hola%2C%20quiero%20agendar%20una%20consulta%20psiqui%C3%A1trica" target="_blank" rel="noopener"><span>Pedir informes</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </article>
 
-          <article class="card service">
+          <article class="service">
             <div class="icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12Z"/><path d="M9 11h.01M12 11h.01M15 11h.01"/></svg>
             </div>
             <h3>Psicoterapia cada 15 días</h3>
             <p>Sesiones individuales con psicólogo cada quince días para trabajar las causas del consumo, prevenir recaídas y sostener tus avances.</p>
-            <ul class="tags"><li>Individual</li><li>Quincenal</li></ul>
-            <a class="btn btn-sm btn-wa" href="https://wa.me/522202855303?text=Hola%2C%20quiero%20informes%20sobre%20la%20psicoterapia%20individual" target="_blank" rel="noopener">Pedir informes</a>
+            <ul class="incluye"><li>Individual</li><li>Quincenal</li></ul>
+            <a class="mas" href="https://wa.me/522202855303?text=Hola%2C%20quiero%20informes%20sobre%20la%20psicoterapia%20individual" target="_blank" rel="noopener"><span>Pedir informes</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </article>
 
-          <article class="card service">
+          <article class="service">
             <div class="icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M15.5 14.2A5 5 0 0 1 21 19"/></svg>
             </div>
             <h3>Sesiones de grupo</h3>
             <p>Grupos terapéuticos guiados por profesionales donde compartes experiencias, aprendes herramientas y encuentras apoyo de personas en tu mismo proceso.</p>
-            <ul class="tags"><li>Guiadas por profesionales</li><li>Apoyo entre pares</li></ul>
-            <a class="btn btn-sm btn-wa" href="https://wa.me/522202855303?text=Hola%2C%20quiero%20informes%20sobre%20las%20sesiones%20de%20grupo" target="_blank" rel="noopener">Pedir informes</a>
+            <ul class="incluye"><li>Guiadas por profesionales</li><li>Apoyo entre pares</li></ul>
+            <a class="mas" href="https://wa.me/522202855303?text=Hola%2C%20quiero%20informes%20sobre%20las%20sesiones%20de%20grupo" target="_blank" rel="noopener"><span>Pedir informes</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </article>
 
-          <article class="card service">
+          <article class="service">
             <div class="icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v6.5L4.6 18.4A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.4-2.6L14 9.5V3"/><path d="M7.5 15h9"/></svg>
             </div>
             <h3>Pruebas antidoping</h3>
             <p>Pruebas de detección de sustancias con resultados confidenciales, para el seguimiento del tratamiento o para familias y empresas que lo soliciten.</p>
-            <ul class="tags"><li>Resultados confidenciales</li><li>Seguimiento</li></ul>
-            <a class="btn btn-sm btn-wa" href="https://wa.me/522202855303?text=Hola%2C%20quiero%20informes%20sobre%20las%20pruebas%20antidoping" target="_blank" rel="noopener">Pedir informes</a>
+            <ul class="incluye"><li>Resultados confidenciales</li><li>Seguimiento</li></ul>
+            <a class="mas" href="https://wa.me/522202855303?text=Hola%2C%20quiero%20informes%20sobre%20las%20pruebas%20antidoping" target="_blank" rel="noopener"><span>Pedir informes</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </article>
         </div>
       </div>
@@ -196,14 +198,15 @@
     <!-- CONDICIONES -->
     <section id="condiciones" class="section-alt">
       <div class="container">
-        <span class="eyebrow">Qué atendemos</span>
-        <h2 class="section-title">Adicciones y salud mental</h2>
-        <p class="section-sub">Lenguaje claro, sin estigmas. Buscamos comprensión y soluciones reales.</p>
-        <div class="grid grid-4">
-          <div class="card cond"><h3>Alcohol</h3><p>Tratamiento médico y psicológico para dejar o controlar el consumo de forma segura.</p></div>
-          <div class="card cond"><h3>Opioides</h3><p>Desintoxicación supervisada y naltrexona para mantener la abstinencia.</p></div>
-          <div class="card cond"><h3>Estimulantes</h3><p>Abordaje integral para cocaína, metanfetamina y otras sustancias.</p></div>
-          <div class="card cond"><h3>Ansiedad y depresión</h3><p>Atención psiquiátrica y psicoterapia cuando acompañan a la adicción.</p></div>
+        <div class="section-header">
+          <h2 class="section-title">Adicciones y salud mental</h2>
+          <p class="section-sub">Lenguaje claro, sin estigmas. Buscamos comprensión y soluciones reales.</p>
+        </div>
+        <div class="columnas columnas--4">
+          <div class="columna"><h3>Alcohol</h3><p>Tratamiento médico y psicológico para dejar o controlar el consumo de forma segura.</p></div>
+          <div class="columna"><h3>Opioides</h3><p>Desintoxicación supervisada y naltrexona para mantener la abstinencia.</p></div>
+          <div class="columna"><h3>Estimulantes</h3><p>Abordaje integral para cocaína, metanfetamina y otras sustancias.</p></div>
+          <div class="columna"><h3>Ansiedad y depresión</h3><p>Atención psiquiátrica y psicoterapia cuando acompañan a la adicción.</p></div>
         </div>
       </div>
     </section>
@@ -211,67 +214,69 @@
     <!-- PROCESO -->
     <section id="proceso">
       <div class="container">
-        <span class="eyebrow">Cómo funciona</span>
-        <h2 class="section-title">Un camino claro, a tu ritmo</h2>
-        <p class="section-sub">Sin internamiento: vienes a consulta, regresas a casa y nosotros damos seguimiento.</p>
-        <div class="steps">
-          <div class="step">
-            <div class="num">1</div>
+        <div class="section-header">
+          <h2 class="section-title">Un camino claro, a tu ritmo</h2>
+          <p class="section-sub">Sin internamiento: vienes a consulta, regresas a casa y nosotros damos seguimiento.</p>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="num" aria-hidden="true">1</span>
             <h3>Primer contacto</h3>
             <p>Escríbenos por WhatsApp o déjanos tus datos. Te escuchamos con total confidencialidad.</p>
-          </div>
-          <div class="step">
-            <div class="num">2</div>
+          </li>
+          <li class="step">
+            <span class="num" aria-hidden="true">2</span>
             <h3>Valoración</h3>
             <p>Evaluación médica, psiquiátrica y psicológica para entender tu situación.</p>
-          </div>
-          <div class="step">
-            <div class="num">3</div>
+          </li>
+          <li class="step">
+            <span class="num" aria-hidden="true">3</span>
             <h3>Plan personalizado</h3>
             <p>Definimos contigo el tratamiento: medicamento, terapia, grupos o desintoxicación en casa.</p>
-          </div>
-          <div class="step">
-            <div class="num">4</div>
+          </li>
+          <li class="step">
+            <span class="num" aria-hidden="true">4</span>
             <h3>Seguimiento</h3>
             <p>Psicoterapia quincenal, grupos y pruebas para sostener tus avances y prevenir recaídas.</p>
-          </div>
-        </div>
+          </li>
+        </ol>
       </div>
     </section>
 
     <!-- EQUIPO -->
     <section id="equipo" class="section-alt">
       <div class="container">
-        <span class="eyebrow">Nuestro equipo</span>
-        <h2 class="section-title">Profesionales que te acompañan</h2>
-        <p class="section-sub">Un equipo multidisciplinario con experiencia en adicciones y salud mental.</p>
-        <div class="grid grid-3">
+        <div class="section-header">
+          <h2 class="section-title">Profesionales que te acompañan</h2>
+          <p class="section-sub">Un equipo multidisciplinario con experiencia en adicciones y salud mental.</p>
+        </div>
+        <div class="columnas">
           <!-- TODO: agregar cédula profesional y foto (assets/equipo-sergio.jpg) -->
-          <article class="card team-card">
+          <article class="columna team-card">
             <div class="photo" aria-hidden="true">S</div>
             <div>
-              <div class="role">Psiquiatra</div>
               <h3>Dr. Sergio Trujillo</h3>
-              <p>Diagnóstico y tratamiento de la adicción y de trastornos como ansiedad o depresión.</p>
+              <div class="role">Psiquiatra</div>
             </div>
+            <p>Diagnóstico y tratamiento de la adicción y de trastornos como ansiedad o depresión.</p>
           </article>
           <!-- TODO: agregar apellido, cédula profesional y foto (assets/equipo-aldair.jpg) -->
-          <article class="card team-card">
+          <article class="columna team-card">
             <div class="photo" aria-hidden="true">A</div>
             <div>
-              <div class="role">Médico general</div>
               <h3>Dr. Aldair</h3>
-              <p>Valoración médica y seguimiento de tu salud durante todo el tratamiento.</p>
+              <div class="role">Médico general</div>
             </div>
+            <p>Valoración médica y seguimiento de tu salud durante todo el tratamiento.</p>
           </article>
           <!-- TODO: agregar apellido, cédula profesional y foto (assets/equipo-ernesto.jpg) -->
-          <article class="card team-card">
+          <article class="columna team-card">
             <div class="photo" aria-hidden="true">E</div>
             <div>
-              <div class="role">Psicoterapeuta</div>
               <h3>Ernesto</h3>
-              <p>Psicoterapia individual y acompañamiento en tu proceso de recuperación.</p>
+              <div class="role">Psicoterapeuta</div>
             </div>
+            <p>Psicoterapia individual y acompañamiento en tu proceso de recuperación.</p>
           </article>
         </div>
       </div>
@@ -280,49 +285,52 @@
     <!-- TESTIMONIOS -->
     <section id="testimonios">
       <div class="container">
-        <span class="eyebrow">Testimonios</span>
-        <h2 class="section-title">Historias de cambio</h2>
-        <p class="section-sub">Compartidas con autorización.</p>
-        <div class="grid grid-2">
-          <div class="card">
-            <p class="quote">“Entendimos como familia lo que pasaba y cómo acompañar mejor.”</p>
-            <div class="person">
-              <div class="avatar" aria-hidden="true"></div>
-              <div><strong>Madre de P.</strong><br><span class="note">Terapia familiar</span></div>
-            </div>
-          </div>
-          <div class="card">
-            <p class="quote">“No es fácil, pero aquí me sentí visto y respetado. Eso lo cambió todo.”</p>
-            <div class="person">
-              <div class="avatar" aria-hidden="true"></div>
-              <div><strong>M., 41 años</strong><br><span class="note">Consulta externa</span></div>
-            </div>
-          </div>
+        <div class="section-header">
+          <h2 class="section-title">Historias de cambio</h2>
+          <p class="section-sub">Compartidas con autorización.</p>
+        </div>
+        <div class="citas">
+          <figure class="cita">
+            <blockquote>“Entendimos como familia lo que pasaba y cómo acompañar mejor.”</blockquote>
+            <figcaption><strong>Madre de P.</strong>, terapia familiar</figcaption>
+          </figure>
+          <figure class="cita">
+            <blockquote>“No es fácil, pero aquí me sentí visto y respetado. Eso lo cambió todo.”</blockquote>
+            <figcaption><strong>M., 41 años</strong>, consulta externa</figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
     <!-- GALERÍA -->
-    <section id="galeria" class="section-alt">
+    <section id="galeria" class="instalaciones">
       <div class="container">
-        <span class="eyebrow">Instalaciones</span>
-        <h2 class="section-title">Espacios que invitan a la calma</h2>
-        <p class="section-sub">Consultorios y salas pensados para que te sientas en confianza.</p>
-        <div class="gallery">
-          <img src="assets/photo1.jpeg" alt="Recepción de Clínica San Agustín Puebla" loading="lazy">
-          <img src="assets/photo2.jpeg" alt="Sala para sesiones de grupo" loading="lazy">
-          <img src="assets/photo5.jpeg" alt="Sala de terapia individual" loading="lazy">
-          <img src="assets/photo6.jpeg" alt="Consultorio de psiquiatría" loading="lazy">
-          <img src="assets/photo4.jpeg" alt="Jardín y espacios exteriores" loading="lazy">
+        <div class="section-header">
+          <h2 class="section-title">Espacios que invitan a la calma</h2>
+          <p class="section-sub">Consultorios, salas y jardín pensados para que te sientas en confianza.</p>
+        </div>
+        </div>
+      <div class="carrusel">
+        <div class="carrusel-anillo">
+          <div class="carrusel-panel" style="--i:0"><img src="assets/galeria/recepcion.webp" width="1000" height="666" loading="lazy" alt="Sala de recepción"></div>
+          <div class="carrusel-panel" style="--i:1"><img src="assets/galeria/jardin.webp" width="1000" height="666" loading="lazy" alt="Jardín con camino de piedra"></div>
+          <div class="carrusel-panel" style="--i:2"><img src="assets/galeria/sala-detalle.webp" width="1000" height="666" loading="lazy" alt="Flores en la mesa de la sala de espera"></div>
+          <div class="carrusel-panel" style="--i:3"><img src="assets/galeria/fachada.webp" width="1000" height="666" loading="lazy" alt="Fachada de la clínica entre árboles"></div>
+          <div class="carrusel-panel" style="--i:4"><img src="assets/galeria/consultorio-fuente.webp" width="1000" height="666" loading="lazy" alt="Escritorio con vista a la fuente"></div>
+          <div class="carrusel-panel" style="--i:5"><img src="assets/galeria/jardin-entrada.webp" width="1000" height="666" loading="lazy" alt="Jardín y entrada de la clínica"></div>
+          <div class="carrusel-panel" style="--i:6"><img src="assets/galeria/placa.webp" width="1000" height="666" loading="lazy" alt="Placa de Clínica San Agustín"></div>
         </div>
       </div>
     </section>
 
     <!-- FAQ -->
     <section id="faq">
-      <div class="container">
-        <span class="eyebrow">Preguntas frecuentes</span>
-        <h2 class="section-title">Resolvemos tus dudas</h2>
+      <div class="container faq-grid">
+        <div class="faq-lado">
+          <h2 class="section-title">Resolvemos tus dudas</h2>
+          <p class="section-sub">¿No encuentras tu pregunta? Escríbenos y te respondemos en confianza.</p>
+          <a class="btn btn-ghost" href="https://wa.me/522202855303?text=Hola%2C%20tengo%20una%20duda" target="_blank" rel="noopener">Preguntar por WhatsApp</a>
+        </div>
         <div class="faq">
           <details>
             <summary>¿Necesito internarme?</summary>
@@ -355,16 +363,22 @@
     <!-- CONTACTO -->
     <section id="contacto" class="section-alt">
       <div class="container">
-        <span class="eyebrow">Contacto</span>
-        <h2 class="section-title">Agenda tu valoración</h2>
-        <p class="section-sub">Déjanos tus datos o escríbenos directo por WhatsApp. Te respondemos a la brevedad.</p>
+        <div class="section-header">
+          <h2 class="section-title">Agenda tu valoración</h2>
+          <p class="section-sub">Déjanos tus datos o escríbenos directo por WhatsApp. Te respondemos a la brevedad.</p>
+        </div>
 
         <div class="contact-grid">
           <form id="contactForm" onsubmit="handleSubmit(event)">
-            <input name="nombre" type="text" maxlength="100" placeholder="Nombre" autocomplete="name" required>
-            <input name="telefono" type="tel" maxlength="40" placeholder="Teléfono / WhatsApp" autocomplete="tel" required>
-            <select name="motivo" aria-label="Servicio de interés">
-              <option value="">¿Qué servicio te interesa?</option>
+            <label>Nombre
+              <input name="nombre" type="text" maxlength="100" autocomplete="name" required>
+            </label>
+            <label>Teléfono o WhatsApp
+              <input name="telefono" type="tel" maxlength="40" autocomplete="tel" required>
+            </label>
+            <label>Servicio que te interesa
+              <select name="motivo">
+              <option value="">Elige una opción</option>
               <option>Naltrexona (oral o implante)</option>
               <option>Desintoxicación en casa</option>
               <option>Consulta psiquiátrica</option>
@@ -373,24 +387,30 @@
               <option>Pruebas antidoping</option>
               <option>No estoy seguro / Valoración</option>
             </select>
-            <textarea name="mensaje" maxlength="3000" placeholder="Mensaje (opcional)"></textarea>
+            </label>
+            <label><span>Mensaje <small>(opcional)</small></span>
+              <textarea name="mensaje" maxlength="3000"></textarea>
+            </label>
             <div class="hp" aria-hidden="true"><input name="sitio_web" type="text" tabindex="-1" autocomplete="off"></div>
             <button class="btn" type="submit">Enviar</button>
             <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
           </form>
 
-          <div class="map">
+          <div>
+            <dl class="datos">
+              <div><dt>WhatsApp</dt><dd><a href="https://wa.me/522202855303" target="_blank" rel="noopener">220 285 53 03</a></dd></div>
+              <div><dt>Teléfono</dt><dd><a href="tel:+522202855303">220 285 53 03</a></dd></div>
+              <div><dt>Correo</dt><dd><a href="mailto:clinicasanagustin29@gmail.com">clinicasanagustin29@gmail.com</a></dd></div>
+              <div><dt>Dirección</dt><dd>Magnolias 13, Sta. Cruz Buenavista, Puebla, Pue. 72150<br><a href="https://maps.app.goo.gl/DA9fgriXndRbEeKN6" target="_blank" rel="noopener">Abrir en Google Maps</a></dd></div>
+            </dl>
+            <div class="map">
             <iframe
               title="Mapa — Clínica San Agustín"
               src="https://www.google.com/maps?q=Magnolias+13,+Sta.+Cruz+Buenavista,+Puebla+72150&output=embed"
               allowfullscreen=""
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"></iframe>
-            <address>
-              Magnolias 13, Sta. Cruz Buenavista<br>
-              Heroica Puebla de Zaragoza, Pue. 72150<br>
-              <a href="https://maps.app.goo.gl/DA9fgriXndRbEeKN6" target="_blank" rel="noopener">Abrir en Google Maps</a>
-            </address>
+            </div>
           </div>
         </div>
       </div>
@@ -428,7 +448,7 @@
     <span>WhatsApp</span>
   </a>
 
-  <script src="scripts.js?v=2026-12-29b"></script>
+  <script src="scripts.js?v=2026-12-30"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
