@@ -28,15 +28,14 @@ function handleSubmit(e) {
   e.preventDefault();
   const data = Object.fromEntries(new FormData(e.target).entries());
 
-  const to = "administracion@sanagustinoficial.com";
-  const cc = "dr.sergiotrujillo@sanagustinoficial.com";
+  const to = "clinicasanagustin29@gmail.com";
   const subj = encodeURIComponent("Nueva solicitud desde la web — " + (data.nombre || "Sin nombre"));
   const body = encodeURIComponent(
     "Teléfono/WhatsApp: " + (data.telefono || "") + "\n" +
     "Motivo: " + (data.motivo || "") + "\n\n" +
     "Mensaje:\n" + (data.mensaje || "")
   );
-  const mailto = `mailto:${to}?cc=${encodeURIComponent(cc)}&subject=${subj}&body=${body}`;
+  const mailto = `mailto:${to}?subject=${subj}&body=${body}`;
 
   // intenta abrir cliente de correo
   window.location.href = mailto;
