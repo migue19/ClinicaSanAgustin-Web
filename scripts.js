@@ -23,38 +23,72 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 });
 
-// Función preservada: handleSubmit (no eliminar)
-function handleSubmit(e) {
+// Manda el formulario a contacto.php. Solo confirma si el servidor lo envió;
+// si falla, conserva lo escrito y ofrece WhatsApp y correo con el mensaje listo.
+async function handleSubmit(e) {
   e.preventDefault();
-  const data = Object.fromEntries(new FormData(e.target).entries());
+  const form = e.target;
+  const status = document.getElementById('formStatus');
+  const button = form.querySelector('button[type="submit"]');
+  if (button.disabled) return;
 
-  const to = "clinicasanagustin29@gmail.com";
-  const subj = encodeURIComponent("Nueva solicitud desde la web — " + (data.nombre || "Sin nombre"));
-  const body = encodeURIComponent(
-    "Teléfono/WhatsApp: " + (data.telefono || "") + "\n" +
-    "Motivo: " + (data.motivo || "") + "\n\n" +
-    "Mensaje:\n" + (data.mensaje || "")
+  const formData = new FormData(form);
+  const data = Object.fromEntries(formData.entries());
+
+  button.disabled = true;
+  button.textContent = 'Enviando…';
+  status.className = 'form-status';
+  status.textContent = '';
+
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 20000);
+  let sent = false;
+  let reason = '';
+  try {
+    const res = await fetch('contacto.php', { method: 'POST', body: formData, signal: controller.signal });
+    const json = await res.json();
+    sent = res.ok && json.ok === true;
+    if (res.status === 422) reason = json.error;
+  } catch (err) {
+    sent = false;
+  } finally {
+    clearTimeout(timer);
+    button.disabled = false;
+    button.textContent = 'Enviar';
+  }
+
+  if (sent) {
+    status.classList.add('ok');
+    status.textContent = 'Recibimos tu mensaje. Te contactaremos pronto.';
+    form.reset();
+    return;
+  }
+
+  status.classList.add('error');
+  if (reason) {
+    status.textContent = reason;
+    return;
+  }
+
+  const text =
+    'Nombre: ' + (data.nombre || '') + '\n' +
+    'Teléfono/WhatsApp: ' + (data.telefono || '') + '\n' +
+    'Motivo: ' + (data.motivo || '') + '\n' +
+    'Mensaje: ' + (data.mensaje || '');
+  const link = (href, label) => {
+    const a = document.createElement('a');
+    a.href = href;
+    a.textContent = label;
+    return a;
+  };
+  const wa = link('https://wa.me/522202855303?text=' + encodeURIComponent(text), 'WhatsApp');
+  wa.target = '_blank';
+  wa.rel = 'noopener';
+  const mail = link(
+    'mailto:clinicasanagustin29@gmail.com?subject=' +
+      encodeURIComponent('Nueva solicitud desde la web — ' + (data.nombre || '')) +
+      '&body=' + encodeURIComponent(text),
+    'correo'
   );
-  const mailto = `mailto:${to}?subject=${subj}&body=${body}`;
-
-  // intenta abrir cliente de correo
-  window.location.href = mailto;
-
-  // prepara WhatsApp (número internacional sin signos)
-  const waNumber = "522202855303";
-  const waText = encodeURIComponent(
-    "Hola, soy " + (data.nombre || "") + ".\n" +
-    "Motivo: " + (data.motivo || "") + ".\n" +
-    "Mensaje: " + (data.mensaje || "") + ".\n" +
-    "Mi teléfono: " + (data.telefono || "")
-  );
-  const waLink = `https://wa.me/${waNumber}?text=${waText}`;
-
-  setTimeout(() => {
-    if (confirm("¿Deseas también enviarnos este mensaje por WhatsApp?")) {
-      window.open(waLink, "_blank", "noopener");
-    }
-  }, 300);
-
-  e.target.reset();
+  status.append('No pudimos confirmar el envío. Mándanos tu mensaje por ', wa, ' o por ', mail, '; ya va escrito.');
 }

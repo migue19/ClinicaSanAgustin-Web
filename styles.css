@@ -400,6 +400,14 @@ input, textarea, select {
   color: var(--ink);
 }
 textarea { min-height: 120px; resize: vertical; }
+.hp { position: absolute; left: -9999px; }
+.btn:disabled { opacity: .65; cursor: progress; transform: none; }
+.form-status { margin: 0; }
+.form-status:empty { display: none; }
+.form-status.ok, .form-status.error { padding: 12px 14px; border-radius: 12px; }
+.form-status.ok { background: #e6f4ea; color: #14532d; }
+.form-status.error { background: #fdecea; color: #7f1d1d; }
+.form-status a { color: inherit; font-weight: 600; text-decoration: underline; }
 
 .map iframe { border: 0; border-radius: 16px; display: block; width: 100%; height: 340px; }
 .map address { font-style: normal; margin-top: 10px; color: var(--muted); }

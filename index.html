@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2026-11-19">
+  <link rel="stylesheet" href="styles.css?v=2026-12-29">
 
   <link rel="icon" href="assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -361,8 +361,8 @@
 
         <div class="contact-grid">
           <form id="contactForm" onsubmit="handleSubmit(event)">
-            <input name="nombre" type="text" placeholder="Nombre" autocomplete="name" required>
-            <input name="telefono" type="tel" placeholder="Teléfono / WhatsApp" autocomplete="tel" required>
+            <input name="nombre" type="text" maxlength="100" placeholder="Nombre" autocomplete="name" required>
+            <input name="telefono" type="tel" maxlength="40" placeholder="Teléfono / WhatsApp" autocomplete="tel" required>
             <select name="motivo" aria-label="Servicio de interés">
               <option value="">¿Qué servicio te interesa?</option>
               <option>Naltrexona (oral o implante)</option>
@@ -373,8 +373,10 @@
               <option>Pruebas antidoping</option>
               <option>No estoy seguro / Valoración</option>
             </select>
-            <textarea name="mensaje" placeholder="Mensaje (opcional)"></textarea>
+            <textarea name="mensaje" maxlength="3000" placeholder="Mensaje (opcional)"></textarea>
+            <div class="hp" aria-hidden="true"><input name="sitio_web" type="text" tabindex="-1" autocomplete="off"></div>
             <button class="btn" type="submit">Enviar</button>
+            <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
           </form>
 
           <div class="map">
@@ -426,7 +428,7 @@
     <span>WhatsApp</span>
   </a>
 
-  <script src="scripts.js?v=2026-12-29"></script>
+  <script src="scripts.js?v=2026-12-29b"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
