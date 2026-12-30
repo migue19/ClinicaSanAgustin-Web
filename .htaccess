@@ -1,0 +1,7 @@
+# El navegador debe preguntar por la version nueva de la pagina en cada visita.
+# CSS y JS no lo necesitan: cambian de direccion con ?v= en index.html.
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
